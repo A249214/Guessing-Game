@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="game-container">
+    <h1>Guess the Letter!</h1>
+    <p>I'm thinking of a letter between A and Z.</p>
+    
+    <input type="text" id="guessInput" maxlength="1" placeholder="A-Z">
+    <button onclick="checkGuess()">Guess!</button>
+    
+    <p id="message"></p>
+    <button id="resetBtn" onclick="resetGame()" style="display:none;">Play Again</button>
+</div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
